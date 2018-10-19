@@ -70,6 +70,7 @@ Step 12 - if you already have a Postman collection added
 	20. Select the Get Transactions request and click **Send**.
 </details>
 
+
 <details>
     <summary>Using the Java SDK</summary>
 
