@@ -38,7 +38,8 @@ Step 12 - if you already have a Postman collection added
 
 <details>
     <summary>Using Postman</summary>
-    ## Configure Postman
+    
+### Configure Postman
 
 10. Under Tools, click 'Download Postman Collection'
 11. Open Postman and import the application's Postman collection by clicking 'Import' and importing the file
@@ -53,7 +54,7 @@ Under the variables tab, replace the value of the `application-secret` with the 
 ![Create Application User](https://storage.googleapis.com/static.yapily.com/images/postman/CreateUser.png)
 14. Copy the `uuid` returned from this request and paste this as the `user-uuid` value as a global variable for this folder (the same as you did for the `application-secret` in step 12).
 
-## User Authorisation
+### User Authorisation
 
 15. Expand the Financial Data folder of your Postman collection and select the Create Account Authorisation (POST https://api.yapily.com/account-auth-requests). Check the contents body. If you have a callback configured in the dashboard (it can be a dummy url), set it as the value of the `callback` field, otherwise remove it. Click **Send**.
 ![Account authorisation](https://storage.googleapis.com/static.yapily.com/images/postman/AccountAuthorisation.png)
@@ -66,14 +67,12 @@ _If you did not use a callback (e.g. you intend to poll for the consent): return
 
 Copy the consent token and set it as the value of the Postman collection variable `consent-token`.
 
-## Get Financial Data!
+### Get Financial Data!
 
 18. Select the Get Accounts request and click **Send**. Copy the `accountId` of the account of interest and paste it as a Postman collection variable for your collection (see step 12).
 19. Select the Get Account request and click **Send**.
 20. Select the Get Transactions request and click **Send**.
 </details>
-
-**That's it!**
 
 ## Next Steps
 
