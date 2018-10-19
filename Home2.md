@@ -8,6 +8,10 @@ Requirements:
 
 Estimated time: ~15 mins
 
+Start from...
+
+Step 1 - if you do not have an application in the Yapily Dashboard
+
 Step 5 - if you already have an application to test in the Dashboard
 
 Step 12 - if you already have a Postman collection added
