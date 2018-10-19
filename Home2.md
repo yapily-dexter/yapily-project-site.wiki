@@ -110,6 +110,8 @@ mvn dependency:copy-dependencies
 java -cp target/yapily-sdk-examples-0.1.1.jar:target/dependency/* yapily.examples.ExampleAccountDetails
 ```
 
+![Example Account Details](https://storage.googleapis.com/static.yapily.com/images/tutorial/exampleAccountDetailsJava.png)
+
 </details>
 
 ## Next Steps
