@@ -94,10 +94,6 @@ cd yapily-sdk-java/examples
 
 Open the file _src/main/java/yapily/examples/Constants.java_ in the editor of your choice and change the values of the string constants `APPLICATION_ID` and `APPLICATION_SECRET` to the application key and secret of your Yapily application obtained from the Dashboard.
 
-```
-mvn package
-```
-
 Now simply run the example classes in your IDE of choice or, to run the ExampleAccountDetails class on the command line, run maven package, copy the dependencies and run the compiled class
 
 ```
