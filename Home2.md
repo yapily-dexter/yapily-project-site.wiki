@@ -30,7 +30,7 @@ Step 12 - if you already have a Postman collection added
 9. Download the Secret
 ![Download Application Secret](https://storage.googleapis.com/static.yapily.com/images/dashboard/downloadApplicationSecret.png)
 
-## Testing
+## Instructions
 
 <details>
     <summary>Using Postman</summary>
@@ -72,7 +72,7 @@ Copy the consent token and set it as the value of the Postman collection variabl
 
 
 <details>
-    <summary>Using the Java SDK</summary>
+    <summary>Using Java SDK</summary>
 
 Clone the Java SDK project into a directory using Git:
 
