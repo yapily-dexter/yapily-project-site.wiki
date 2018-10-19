@@ -80,23 +80,25 @@ Copy the consent token and set it as the value of the Postman collection variabl
 <details>
     <summary>Using Java SDK</summary>
 
-Clone the Java SDK project into a directory using Git:
+Clone the Java SDK project into a directory using Git
 
-```git clone git@github.com:yapily/yapily-sdk-java.git```
+```
+git clone git@github.com:yapily/yapily-sdk-java.git
+```
 
-Change to the examples directory and run Maven compile:
+Change to the examples directory
 
 ```
 cd yapily-sdk-java/examples
 ```
 
-Open the file _src/main/java/yapily/examples/Constants.java_ in the editor of your choice and change the values of the string constants `APPLICATION_ID` and `APPLICATION_SECRET` to the ID and secret of your Yapily application obtained from the Dashboard.
+Open the file _src/main/java/yapily/examples/Constants.java_ in the editor of your choice and change the values of the string constants `APPLICATION_ID` and `APPLICATION_SECRET` to the application key and secret of your Yapily application obtained from the Dashboard.
 
 ```
 mvn package
 ```
 
-Run the example code in your IDE or if, for example, you would like to run the ExampleAccountDetails class on the command line, run maven package, copy the dependencies and run the compiled class:
+Now simply run the example classes in your IDE of choice or, to run the ExampleAccountDetails class on the command line, run maven package, copy the dependencies and run the compiled class
 
 ```
 mvn package
