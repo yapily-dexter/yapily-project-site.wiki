@@ -32,7 +32,7 @@ Step 12 - if you already have a Postman collection added
 
 ## Instructions
 
-Each guide can be expanded for you to follow and retrieve fincancial data either making API calls directly or using one of the Swagger-generated SDKs. The SDKs were generated for the Yapily API's [Swagger specification](https://api.yapily.com/docs/swagger.json). Alternatively, you can generate your own SDK manually or using [Swagger Code Generator](https://github.com/swagger-api/swagger-codegen).
+Complete any set of instructions below to see the Yapily API in action. The SDKs were generated for the Yapily API's [Swagger specification](https://api.yapily.com/docs/swagger.json). Alternatively, you can generate your own SDK manually or using [Swagger Code Generator](https://github.com/swagger-api/swagger-codegen).
 
 <details>
     <summary>Using Postman</summary>
