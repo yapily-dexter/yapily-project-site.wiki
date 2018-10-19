@@ -78,11 +78,17 @@ Copy the consent token and set it as the value of the Postman collection variabl
 <details>
     <summary>Using Java SDK</summary>
 
+### Clone the example code
+
 Clone the Java SDK project into a directory using Git
 
 ```
 git clone git@github.com:yapily/yapily-sdk-java.git
 ```
+
+### Configure the project
+
+These steps can be completed in your IDE or on the command line. The command line commands are given below.
 
 Change to the examples directory
 
@@ -92,7 +98,11 @@ cd yapily-sdk-java/examples
 
 Open the file _src/main/java/yapily/examples/Constants.java_ in the editor of your choice and change the values of the string constants `APPLICATION_ID` and `APPLICATION_SECRET` to the application key and secret of your Yapily application obtained from the Dashboard.
 
-Now simply run the example classes in your IDE of choice or, to run the ExampleAccountDetails class on the command line, run maven package, copy the dependencies and run the compiled class
+In the folder _src/main/yapily/examples_ you will find classes prefixed with 'Example' (e.g. _ExampleAccountDetails.java_). Each class can be run independently with its own main method and performs a set of tasks that demonstrate connectivity to the Yapily API using the generated SDK. For classes that connect to an institution, you should set the value of the string constant `INSTITUTION_ID` to the ID of the insitution that you have added to your application in the dashboard before running.
+
+### User Authorisation & Financial Data!
+
+Once ready, simply run the example classes in your IDE of choice or, to run the ExampleAccountDetails class on the command line, run maven package, copy the dependencies and run the compiled class
 
 ```
 mvn package
