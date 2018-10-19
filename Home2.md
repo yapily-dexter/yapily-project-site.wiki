@@ -1,6 +1,4 @@
-## Details
-
-Requirements:
+## Requirements
 
 - [Register on the Yapily Dashboard](https://dashboard.yapily.com/register)
 
